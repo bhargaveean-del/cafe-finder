@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Café Finder ☕</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">☕ Café Finder</div>
+
+        <button id="locationBtn" class="location-btn">
+            📍 Find Cafés Near Me
+        </button>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">YOUR PERFECT CUP IS WAITING</p>
+
+            <h1>
+                Find Your Next
+                <span>Favourite Café</span>
+            </h1>
+
+            <p class="description">
+                Discover cafés around you, check ratings, explore locations
+                and find the perfect place for your next coffee break.
+            </p>
+
+            <!-- Search -->
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for a café..."
+                >
+
+                <button id="searchBtn">
+                    🔍 Search
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="section-header">
+
+            <div>
+                <p class="small-title">DISCOVER</p>
+                <h2>Cafés Near You</h2>
+            </div>
+
+            <div class="filters">
+
+                <button class="filter-btn active">
+                    All
+                </button>
+
+                <button class="filter-btn">
+                    ⭐ 4+
+                </button>
+
+                <button class="filter-btn">
+                    ☕ Open Now
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Café Results -->
+        <section id="cafeResults" class="cafe-grid">
+
+            <!-- Temporary cards -->
+            <div class="cafe-card">
+
+                <div class="cafe-image">
+                    ☕
+                </div>
+
+                <div class="cafe-info">
+
+                    <h3>Finding cafés...</h3>
+
+                    <p class="address">
+                        📍 Allow location access to discover cafés near you.
+                    </p>
+
+                    <div class="cafe-details">
+
+                        <span>⭐ 4.5</span>
+
+                        <span>☕ Café</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Map -->
+        <section class="map-section">
+
+            <div class="section-header">
+                <div>
+                    <p class="small-title">EXPLORE</p>
+                    <h2>Find Cafés on the Map</h2>
+                </div>
+            </div>
+
+            <div id="map">
+                <div class="map-placeholder">
+                    🗺️
+                    <p>Google Maps will appear here</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            ☕ Café Finder
+        </p>
+
+        <p>
+            Find. Sip. Enjoy.
+        </p>
+
+    </footer>
+
+
+    <script>
+    const GOOGLE_MAPS_API_KEY = "AIzaSyBZY7SUMEoSemFzdHssR6PheoOCxpn5U-g";
+</script>
+
+<script src="script.js"></script>
+
+<script
+    async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBZY7SUMEoSemFzdHssR6PheoOCxpn5U-g&loading=async&callback=initMap">
+</script>
+
+</body>
+</html>
